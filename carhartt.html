@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<HTML>
+   <HEAD>
+      <TITLE>pratt carhartt</TITLE>
+      <link rel="stylesheet" type="text/css" href="web.css">
+      <link rel="icon" type="image/x-icon" href="/images/favicon.png">
+   </HEAD>
+   <BODY>
+      <div id="header"></div>
+<script>
+    fetch('header.html')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('header').innerHTML = data;
+        });
+</script>
+       
+      <div class="container">
+         <div class="wrapper2">
+            <img src="./images/prattcarhartt1.png" alt="carhartt" width="100%">
+         </div>
+         <div class="wrapper2">
+            <img src="./images/prattcarhartt2.png" alt="carhartt" width="100%">
+         </div>
+         <div class="wrapper2">
+            <p>pratt carhartt | sold out
+               <br>
+               <br>custom designs available
+               <br>
+               <br>email <a href="mailto:buybrat@gmail.com?Subject=CARHARTT"><u>buybrat@gmail.com</u></a> to inquire
+            </p>
+         </div>
+      </div>
+      <div id="footer"></div>
+      <script>
+         fetch('footer.html')
+             .then(response => response.text())
+             .then(data => {
+                 document.getElementById('footer').innerHTML = data;
+             });
+     </script>
+   </BODY>
+</HTML>
